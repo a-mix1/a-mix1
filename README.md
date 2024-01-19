@@ -3,7 +3,7 @@
 <h1 align="center">Sup 👋, I'm Ankit</h1>
 
 
-<h4 align="center">🚀Aspiring Software Engineer | Blending functionality with aesthetics 🧩 |🔍Looking for a new oppurtunity </h3>
+<h4 align="center">🚀 Software Engineer at Pursuit Software | Blending functionality with aesthetics 🧩 |🔍Looking for a new oppurtunity </h3>
 
 <h2 align="center">About me:</h2>
 
