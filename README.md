@@ -1,93 +1,47 @@
-[![My GitHub Banner](https://cdna.artstation.com/p/assets/images/images/026/128/252/original/lennart-butz-idea5anim.gif?1587962316)](https://github.com/a-mix1)
-
-<h1 align="center">Sup 👋, I'm Ankit</h1>
-
-
-<h4 align="center">🚀 Software Engineer at Pursuit Software | Blending functionality with aesthetics 🧩 </h3>
-
-<h2 align="center">About me:</h2>
-
-<div class="about-me">
-<div class="image-container">
-    <img src="https://i.pinimg.com/originals/68/06/6f/68066f6ecbd25acb1cf916ad29b220b2.jpg"  align="right"  alt="Your Image" width="300" />
-  </div>
-    
-
-- 🔭 I’m currently working on **React Projects**
-
-- 🌱 I’m currently learning **React JS, DSA**
-
-- 👨‍💻 All of my projects are available at [Portfolio](https://a-mix1.github.io/Ankit/)
-
-- 💬 Ask me about **Java, Python and Frontend Development and other things too**
-
-- 📫 How to reach me **ankitmukherjeebiz@gmail.com**
-
-- 📄 Know about my experiences [Resume](https://drive.google.com/file/d/19dIytIEqm10z-49K9wnBfONWYYRg350H/view)
-
-- ⚡ Fun fact **I edit videos and kick a ball sometimes**
-
-</div>
-
-<h3 align="left">🌐 Socials:</h3>
-<div class="social-icons">
-  <a href="https://linkedin.com/in/ankitmukherjeebiz" target="_blank">
-    <img src="https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white" alt="LinkedIn" />
-  </a>
-  <a href="https://in.pinterest.com/emix420/" target="_blank">
-    <img src="https://img.shields.io/badge/Pinterest-%23E60023.svg?logo=Pinterest&logoColor=white" alt="Pinterest" />
-  </a>
-</div>
-
-
-<div class="tech-stack">
- 
-  <h3 align="left">🌐 Tech Stack:</h3>
-<div class="tech-stack">
-  <a href="https://www.w3schools.com/css/" target="_blank" rel="noreferrer">
-    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original-wordmark.svg" alt="css3" width="40" height="40" />
-  </a>
-  <a href="https://www.w3.org/html/" target="_blank" rel="noreferrer">
-    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original-wordmark.svg" alt="html5" width="40" height="40" />
-  </a>
-  <a href="https://www.java.com" target="_blank" rel="noreferrer">
-    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/java/java-original.svg" alt="java" width="40" height="40" />
-  </a>
-  <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank" rel="noreferrer">
-    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" alt="javascript" width="40" height="40" />
-  </a>
-  <a href="https://www.mysql.com/" target="_blank" rel="noreferrer">
-    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original-wordmark.svg" alt="mysql" width="40" height="40" />
-  </a>
-  <a href="https://www.photoshop.com/en" target="_blank" rel="noreferrer">
-    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/photoshop/photoshop-line.svg" alt="photoshop" width="40" height="40" />
-  </a>
-  <a href="https://www.python.org" target="_blank" rel="noreferrer">
-    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="python" width="40" height="40" />
-  </a>
-  <a href="https://reactjs.org/" target="_blank" rel="noreferrer">
-    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original-wordmark.svg" alt="react" width="40" height="40" />
-  </a>
-</div>
-
-</div>
-<div>
-<h3 align="left">📊 GitHub Stats:</h3>
-    <p>Note: The percentage of language usage is a statistic and does not necessarily reflect my proficiency level</p>
-<div class="github-stats">
-  <p align="left"> <img src="https://komarev.com/ghpvc/?username=a-mix1&label=Profile%20views&color=0e75b6&style=flat" alt="a-mix1" /> </p>
-  <img src="https://github-readme-stats.vercel.app/api?username=a-mix1&theme=radical&hide_border=false&include_all_commits=false&count_private=false" alt="GitHub Stats" />
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=a-mix1&theme=radical&hide_border=false" alt="GitHub Streak Stats" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=a-mix1&theme=radical&hide_border=false&include_all_commits=false&count_private=false&layout=compact" alt="GitHub Top Languages" />
-</div>
-</div>
+<h1 align="center">Hi, I'm Ankit 👋</h1>
+<h3 align="center">Salesforce & Agentforce Developer · shipping AI features to production</h3>
 
 <p align="center">
-  <img src="https://i.pinimg.com/originals/d1/98/fe/d198fe50dc8fb1e540026cd4d332a215.jpg" alt="Footer Image">
+<img src="https://img.shields.io/badge/Salesforce_Certified-Platform_Developer_I-00A1E0?logo=salesforce&logoColor=white" alt="Salesforce Certified Platform Developer I" />
+<img src="https://img.shields.io/badge/Salesforce_Certified-Agentforce_Specialist-032D60?logo=salesforce&logoColor=white" alt="Salesforce Certified Agentforce Specialist" />
 </p>
 
+## What I do
 
+I build on Salesforce for sales teams: Apex, LWC, Flow and integrations, plus generative AI with Agentforce and Prompt Builder. Most of that work is client code, so it lives in private orgs, not here. Here's what it covers:
 
+- 🤖 **Prompt Builder sales assistant, in production.** Reps type or speak a note in English, Hindi or Bengali, and it becomes follow-ups, site-visit bookings and stage changes.
+- 💬 **Customer-facing Agentforce agent** for website visitors, connected through the Agent API, Experience Cloud and Lightning Out, and tested against prompt injection.
+- 🏗️ **Tender-to-opportunity module** for an industrial manufacturer: two-stage approvals in LWC and Apex, 33 Flows, and 3 screen Flows migrated to LWC with a zero-risk parallel run.
+- ⚡ **Governor-limit fix:** a production failure brought from ~90 SOQL queries down to 2, with test coverage up from 68% to 88%.
 
+## Building in public
 
+- 🛠️ A real-time Salesforce app with Platform Events, CI/CD on every pull request with GitHub Actions, and an MCP server so Claude can work with it. Repo coming soon.
 
+## Tech
+
+<p>
+<img src="https://img.shields.io/badge/Apex-00A1E0?logo=salesforce&logoColor=white" alt="Apex" />
+<img src="https://img.shields.io/badge/LWC-00A1E0?logo=salesforce&logoColor=white" alt="LWC" />
+<img src="https://img.shields.io/badge/Agentforce-032D60?logo=salesforce&logoColor=white" alt="Agentforce" />
+<img src="https://img.shields.io/badge/Prompt_Builder-032D60?logo=salesforce&logoColor=white" alt="Prompt Builder" />
+<img src="https://img.shields.io/badge/Flow-00A1E0?logo=salesforce&logoColor=white" alt="Flow" />
+<img src="https://img.shields.io/badge/SOQL-00A1E0?logo=salesforce&logoColor=white" alt="SOQL" />
+<img src="https://img.shields.io/badge/Experience_Cloud-00A1E0?logo=salesforce&logoColor=white" alt="Experience Cloud" />
+<img src="https://img.shields.io/badge/Salesforce_CLI-00A1E0?logo=salesforce&logoColor=white" alt="Salesforce CLI" />
+<img src="https://img.shields.io/badge/JavaScript-F7DF1E?logo=javascript&logoColor=black" alt="JavaScript" />
+<img src="https://img.shields.io/badge/Git-F05032?logo=git&logoColor=white" alt="Git" />
+<img src="https://img.shields.io/badge/GitHub_Actions-2088FF?logo=githubactions&logoColor=white" alt="GitHub Actions" />
+</p>
+
+## Reach me
+
+<p>
+<a href="https://linkedin.com/in/ankitmukherjeebiz"><img src="https://img.shields.io/badge/LinkedIn-0077B5?logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+<a href="mailto:ankitmukherjeebiz@gmail.com"><img src="https://img.shields.io/badge/Email-ankitmukherjeebiz%40gmail.com-D14836?logo=gmail&logoColor=white" alt="Email" /></a>
+</p>
+
+⚡ Fun fact: I edit videos and kick a ball sometimes.
+
+<p align="left"><img src="https://komarev.com/ghpvc/?username=a-mix1&label=Profile%20views&color=0e75b6&style=flat" alt="Profile views" /></p>
