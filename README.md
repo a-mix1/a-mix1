@@ -1,8 +1,7 @@
 <h1 align="center">Hi, I'm Ankit 👋</h1>
 <h3 align="center">Salesforce & Agentforce Developer · shipping AI features to production</h3>
 
-<p align="center">
-<img src="https://img.shields.io/badge/Salesforce_Certified-Platform_Developer_I-00A1E0?logo=salesforce&logoColor=white" alt="Salesforce Certified Platform Developer I" />
+Add Gomoku Online to Building in public<img src="https://img.shields.io/badge/Salesforce_Certified-Platform_Developer_I-00A1E0?logo=salesforce&logoColor=white" alt="Salesforce Certified Platform Developer I" />
 <img src="https://img.shields.io/badge/Salesforce_Certified-Agentforce_Specialist-032D60?logo=salesforce&logoColor=white" alt="Salesforce Certified Agentforce Specialist" />
 </p>
 
@@ -17,6 +16,7 @@ I build on Salesforce for sales teams: Apex, LWC, Flow and integrations, plus ge
 
 ## Building in public
 
+- 🎮 [**Gomoku Online**](https://github.com/a-mix1/gomoku-online): multiplayer five-in-a-row in React and Node. In progress.
 - 🛠️ A real-time Salesforce app with Platform Events, CI/CD on every pull request with GitHub Actions, and an MCP server so Claude can work with it. Repo coming soon.
 
 ## Tech
